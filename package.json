@@ -1,0 +1,11 @@
+{
+  "name": "kostiuk-idz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "express": "^4.22.3"
+  }
+}
